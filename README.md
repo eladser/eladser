@@ -44,6 +44,14 @@ Go. `brew install eladser/tap/mtop`, `scoop install mtop`, or `winget install el
 
 [source](https://github.com/eladser/mtop)
 
+### [onegig](https://onegig.eladser.dev)
+
+Opens JSON files of a gigabyte and more in a browser tab, in 0.8 to 1.8 seconds on my PC. You get a map of which fields take up the space, then you can browse the records as tables, search the whole file, and copy any value or its path. The file is read inside the tab and stays on your computer.
+
+The reader is written in Blood and compiled to an 8 KB WebAssembly module. The rest is plain JavaScript, no build step.
+
+[live](https://onegig.eladser.dev), [source](https://github.com/eladser/onegig)
+
 ### [AeroLens](https://aerolens.eladser.dev)
 
 Real-time flight tracker. Predicts delays through a Groq, Mistral, Gemini fallback chain. You add your trips and it pings you when something changes.
