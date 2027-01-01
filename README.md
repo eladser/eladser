@@ -76,6 +76,12 @@ Runs on .NET 8, 9, 10, and 11. Sibling packages for mail, feature flags, backgro
 
 [source](https://github.com/eladser/AspNetDebugDashboard), [nuget](https://www.nuget.org/packages/AspNetDebugDashboard)
 
+### [spillway](https://spillway.eladser.dev)
+
+A volcano in a browser tab: drag on the slope to dig, and the lava goes where you dug. One 89 KB HTML file in raw WebGPU.
+
+[live](https://spillway.eladser.dev), [source](https://github.com/eladser/spillway)
+
 ### [SimpleConfigDiff](https://eladser.github.io/SimpleConfigDiff/)
 
 Diff config files by structure, not by line, so a reordered YAML key or `"true"` vs `true` isn't a difference worth reading. Ten formats (JSON, YAML, TOML, XML, INI, ENV, Java properties, HCL, CSV, conf), and you can diff across them. Runs in the browser, installs as a PWA, or `npx simple-config-diff` in CI, where it exits non-zero on differences. Nothing leaves your machine.
